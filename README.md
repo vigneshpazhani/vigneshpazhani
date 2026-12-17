@@ -1,6 +1,6 @@
 # Hi, I'm Vignesh Palani 👋
 
-**Performance marketer who builds AI voice agents** · Chennai, India · **Open to fully remote roles, worldwide**
+**Head of Growth & Performance Marketing · DTC & e-commerce · I also build AI voice agents** · Chennai, India · **Open to fully remote roles, worldwide**
 
 I grow products by starting with the customer's pain, not the product's features. I find what each audience is struggling with, build creative that shows the product solving *that* problem, target each persona separately, and measure what actually converts to revenue.
 
